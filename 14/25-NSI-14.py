@@ -31,13 +31,13 @@ def nombre_colonnes(image):
 def negatif(image):
     '''renvoie le negatif de l'image sous la forme
        d'une liste de listes'''
-    # on cree une image de 0 aux memes dimensions 
+    # on cree une image de 0 aux memes dimensions
     # que le parametre image
     nouvelle_image = [[0 for k in range(nombre_colonnes(image))]
          for i in range(nombre_lignes(image))]
 
     for i in range(nombre_lignes(image)):
-        for j in range(nombre_lignes(image)):
+        for j in range(nombre_colonnes(image)):
             nouvelle_image[i][j] = 255- image[i][j]
     return nouvelle_image
 
@@ -49,7 +49,7 @@ def binaire(image, seuil):
                       for i in range(nombre_lignes(image))]
 
     for i in range(nombre_lignes(image)):
-        for j in range(nombre_lignes(image)):
+        for j in range(nombre_colonnes(image)):
             if image[i][j] < seuil :
                 nouvelle_image[i][j] = 0
             else:

@@ -1,5 +1,9 @@
 def maximum_tableau(l):
-    return max(l)
+    maxi = l[0]
+    for i in range(1, len(l)):
+      if maxi < l[i]:
+        maxi = l[i]
+    return maxi
 print(maximum_tableau([98, 12, 104, 23, 131, 9]))
 print(maximum_tableau([-27, 24, -3, 15]))
 
@@ -26,7 +30,7 @@ class Pile:
         return self.contenu.pop()
 
 def bon_parenthesage(ch):
-    """Renvoie un booléen indiquant si la chaîne ch 
+    """Renvoie un booléen indiquant si la chaîne ch
     est bien parenthésée"""
     p = Pile()
     for c in ch:

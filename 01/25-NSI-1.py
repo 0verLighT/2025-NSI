@@ -25,7 +25,8 @@ def nombre_suivant(s):
             resultat += str(compte) + chiffre
             chiffre = s[i]
             compte = 1
-    resultat += str(compte) + chiffre
+    lecture_chiffre = str(compte) + chiffre
+    resultat += lecture_chiffre
     return resultat
 
 
